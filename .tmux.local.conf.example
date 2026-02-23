@@ -1,0 +1,14 @@
+# Machine-specific overrides.
+# Copy to ~/.tmux.local.conf and edit values for each PC.
+
+# Example: use a different default shell
+# set -g default-shell /bin/zsh
+
+# Example: clipboard integration for macOS (requires pbcopy)
+# bind-key -T copy-mode-vi y send -X copy-pipe-and-cancel "pbcopy"
+
+# Example: clipboard integration for Linux (requires xclip)
+# bind-key -T copy-mode-vi y send -X copy-pipe-and-cancel "xclip -in -selection clipboard"
+
+# Example: disable mouse on small terminals
+# set -g mouse off
